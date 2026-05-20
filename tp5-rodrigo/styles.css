@@ -1,0 +1,133 @@
+:root{
+    --color-primario:#2c3031;
+    --color-texto:#1d5757;
+    --color-fondo:#75c9bf;
+    --fuente: fantasy;
+    --color-claro:#8889db;
+}
+
+body { 
+ font-family: var(--fuente);
+ color: var(--color-texto);
+ background-color: var(--color-fondo);
+ font-size: 16px;
+ line-height: 1.6;
+}
+
+h1 {
+ font-size: 2rem;
+ color: var(--color-primario);
+}
+
+h2 {
+ font-size: 1.5rem;
+ color: var(--color-primario);
+ margin-bottom: 12px;
+}
+
+h3 {
+ font-size: 1.15rem;
+ color: var(--color-texto);
+ margin-bottom: 8px;
+}
+
+a {
+ color: var(--color-primario);
+ text-decoration: none;
+}
+
+header {
+ background-color: var(--color-primario);
+ color: white;
+ padding: 40px 40px;
+ text-align: center;
+}
+header h1 {
+ color: white;
+ margin-bottom: 36px;
+}
+nav a {
+ color: var(--color-claro);
+ margin: 0 12px;
+ font-weight: bold;
+ padding: 4px 8px;
+}
+nav a:hover {
+ color: white;
+ border-bottom: 2px solid white;
+}
+main {
+ max-width: 800px;
+ margin: 0 auto;
+ padding:30px 60px ;
+}
+section {
+ margin-bottom: 40px;
+}
+article:hover {
+ border: 1px solid var(--color-claro);
+ border-radius: 8px;
+ padding: 16px 20px;
+ margin-bottom: 16px;
+ transform: rotateY(360 deg)
+}
+.boton:hover{
+  background: var(--purple);
+  transform: scale(1.08);
+}
+footer {
+ background-color: var(--color-texto);
+ color: white;
+ text-align: center;
+ padding: 20px;
+ font-size: 0.875rem;
+}
+ul {
+ list-style: none;
+}
+li {
+ padding: 8px 0;
+ border-bottom: 1px solid var(--color-claro);
+}
+a {
+ transition: color 0.3s;
+ background-color: #8889db;
+ transform: 5s  ;
+}
+.titulo::before {
+  content: "★";
+  color:   var(--yellow);
+  position: right;
+  left:     0;
+}
+.boton:active {
+  transform: scale(0.94);
+  background: var(--cyan);
+}
+p::selection {
+  background: var(--purple);
+  color:#8889db;
+}
+.hobbies::selection{
+  background: var(verde);
+  color: #457945;
+}
+.habilidades li:first-child {
+    color: rgb(0, 119, 255);
+    font-size: 20px;
+    font-weight: bold;
+}
+img {
+  width: 100%;
+  height: 60%;
+  object-fit: cover;
+}
+.sobre-mi{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+.articulo:hover img{
+filter: grayscale(50%);
+transition: 1s;
+}
